@@ -1,5 +1,6 @@
 ### User enpoints are:
-```/api/user```
+1. ```/api/user```
+##### Header must have ```Token``` key
 Returns user JSON
 ```
 {
